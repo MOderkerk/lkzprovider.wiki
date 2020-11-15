@@ -1,5 +1,5 @@
 # Was macht diese Anwendung ?
-Applikation zum Lesen und Konvertierung von Ländernamen und Länderkennzeichen. Folgende Eingaben werden in der aktuellen Version untertsützt:
+Applikation zum Lesen und Konvertierung von Ländernamen und Länderkennzeichen. Folgende Eingaben werden in der aktuellen Version untertstützt:
 
 * Ländername (Case-Sensitiv)
 * iso31661-2
