@@ -1,20 +1,22 @@
-# Was macht diese Anwendung ?
-Applikation zum Lesen und Konvertierung von Ländernamen und Länderkennzeichen. Folgende Eingaben werden in der aktuellen Version untertstützt:
+# Handbuch
+## Installation der fertigen Anwendung
+Um die fertige Anwendung kann man entweder sich die Programmdatei aus dem Repository herunterladen und 
+dann über java -jar <Anwendungsdateiname>.jar starten.
 
-* Ländername (Case-Sensitiv)
-* iso31661-2
-* iso31661-3
-* Kfz Länderkennzeichen
+DockerFile : in Arbeit
 
-# API Dokumentation
+Maven: 
+Die Dependency einbinden 
 
-Die Anwendung bietet einen swagger-ui Endpunkt unter der folgenden URL an: <adresse/ip>:/swagger-ui.html
-(Beispiel: http://localhost:8080/swagger-ui.html) 
-
-Die Open-Api Version 3 Dokumentation kann unter dem Endpunkt <adresse/ip>:port/v3/api-docs
-(Beispiel: http://localhost:8080/v3/api-docs) abgerufen werden.
-
-Eine offline Version findet Du hier 
-
+`<dependency>
+  <groupId>de.oderkerk.tools</groupId>
+  <artifactId>lkzprovider</artifactId>
+  <version><last Version></version>
+</dependency>
+`
 
 
+
+und mittels 
+`mvn install `
+installieren.
